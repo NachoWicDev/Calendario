@@ -1,0 +1,31 @@
+# Linux
+.directory
+.Trash-*
+*~
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java / Maven / Spring Boot
+target/
+*.class
+*.log
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Extras
+/Conceptos e ideas/Concepto de la BD.png
