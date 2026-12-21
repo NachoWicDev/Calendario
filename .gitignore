@@ -29,3 +29,4 @@ coverage/
 
 # Extras
 /Conceptos e ideas/Concepto de la BD.png
+/Backend/calendario/src/main/resources/application.properties
